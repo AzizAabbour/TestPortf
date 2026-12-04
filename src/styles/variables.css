@@ -1,0 +1,86 @@
+/* ============================================
+   Design Tokens — Aziz Aabbour Portfolio
+   ============================================ */
+
+:root {
+  /* Colors */
+  --color-bg: #08090D;
+  --color-bg-elevated: #0E1015;
+  --color-bg-soft: #121419;
+  --color-surface: rgba(255, 255, 255, 0.03);
+  --color-surface-hover: rgba(255, 255, 255, 0.06);
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-strong: rgba(255, 255, 255, 0.14);
+
+  --color-text: #F5F5F5;
+  --color-text-muted: #92939B;
+  --color-text-dim: #6b6c74;
+
+  --color-accent: #496BFF;
+  --color-accent-soft: rgba(73, 107, 255, 0.14);
+  --color-accent-glow: rgba(73, 107, 255, 0.35);
+
+  /* Typography */
+  --font-display: 'Syne', 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --fs-hero: clamp(3.2rem, 11vw, 11rem);
+  --fs-h1: clamp(2.5rem, 7vw, 6rem);
+  --fs-h2: clamp(2rem, 5vw, 4rem);
+  --fs-h3: clamp(1.4rem, 2.5vw, 2.2rem);
+  --fs-body: clamp(1rem, 1.1vw, 1.125rem);
+  --fs-small: 0.875rem;
+  --fs-tiny: 0.75rem;
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+  --space-3xl: 9rem;
+
+  /* Layout */
+  --container-max: 1440px;
+  --container-pad: clamp(1.25rem, 5vw, 5rem);
+  --nav-height: 72px;
+
+  /* Effects */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 32px;
+
+  --shadow-glow: 0 0 60px -10px var(--color-accent-glow);
+  --shadow-card: 0 20px 60px -20px rgba(0, 0, 0, 0.6);
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* Motion */
+  --dur-fast: 0.2s;
+  --dur-base: 0.4s;
+  --dur-slow: 0.8s;
+}
+
+/* Light theme overrides */
+[data-theme="light"] {
+  --color-bg: #F5F5F5;
+  --color-bg-elevated: #FFFFFF;
+  --color-bg-soft: #EDEEF2;
+  --color-surface: rgba(8, 9, 13, 0.03);
+  --color-surface-hover: rgba(8, 9, 13, 0.06);
+  --color-border: rgba(8, 9, 13, 0.1);
+  --color-border-strong: rgba(8, 9, 13, 0.18);
+
+  --color-text: #08090D;
+  --color-text-muted: #5a5b63;
+  --color-text-dim: #8a8b93;
+
+  --color-accent-soft: rgba(73, 107, 255, 0.1);
+  --color-accent-glow: rgba(73, 107, 255, 0.25);
+
+  --shadow-card: 0 20px 60px -20px rgba(8, 9, 13, 0.15);
+}

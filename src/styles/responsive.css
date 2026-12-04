@@ -1,0 +1,56 @@
+/* ============================================
+   Responsive Breakpoints
+   ============================================ */
+
+/* Large desktops */
+@media (max-width: 1280px) {
+  :root {
+    --container-max: 1200px;
+  }
+}
+
+/* Laptop */
+@media (max-width: 1024px) {
+  :root {
+    --container-pad: 2.5rem;
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  :root {
+    --container-pad: 1.5rem;
+    --nav-height: 64px;
+  }
+
+  .section {
+    padding: clamp(3.5rem, 8vw, 6rem) 0;
+  }
+
+  .section-head {
+    margin-bottom: clamp(2rem, 5vw, 3.5rem);
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  :root {
+    --container-pad: 1.1rem;
+  }
+
+  .btn {
+    padding: 0.85rem 1.4rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* Touch devices — disable hover-heavy interactions */
+@media (hover: none) {
+  .card:hover {
+    transform: none;
+  }
+  .btn-primary:hover,
+  .btn-ghost:hover {
+    transform: none;
+  }
+}
